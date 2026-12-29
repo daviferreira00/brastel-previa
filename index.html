@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brastel Celulares | Campina Grande</title>
+<meta name="description" content="iPhone, Samsung, Xiaomi, realme, capinhas, acessórios e JBL Boombox 4 no Centro de Campina Grande. Rua Marquês do Herval, 151, Loja 17.">
+<meta name="theme-color" content="#050506">
+<meta property="og:title" content="Brastel Celulares">
+<meta property="og:description" content="Celulares, capinhas, acessórios e JBL Boombox 4 no Centro de Campina Grande.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" type="image/png" href="assets/icone.png">
+<link rel="apple-touch-icon" href="assets/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--black:#050506;--ink:#fff;--soft:#bdbdc6;--line:#303037;--orange:#f58220;--rust:#ff9a45;
+--tam:min(46vw,620px);--sai:-72px;--trilhas:url(assets/circuito-direita.svg) right var(--sai) top/var(--tam) auto no-repeat,url(assets/circuito-esquerda.svg) left var(--sai) bottom/var(--tam) auto no-repeat;
+--piano:var(--trilhas),linear-gradient(116deg,#ffffff1c,#ffffff08 31%,#fff0 31.200%),linear-gradient(#17171b,#050506 38%,#050506 78%,#101013)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--black);color:var(--ink);font:500 17px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-weight:600;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(38px,5vw,64px);line-height:1.06}
+h2{font-size:clamp(30px,3.400vw,44px);line-height:1.12}
+h3{font-size:25px;line-height:1.25}
+.wrap{max-width:1240px;margin:auto;padding-inline:max(5vw,18px)}
+.symbols{position:absolute;width:0;height:0}
+
+.top{position:sticky;top:0;z-index:5;background:linear-gradient(#232328,#0b0b0d 50%,#050506 50.500%);border-bottom:1px solid #ffffff24;color:#fff}
+.top .wrap{display:flex;align-items:center;gap:34px;min-height:72px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.logo img{display:block;width:150px;height:auto}
+.logo .simb{width:58px;flex:none}
+footer .logo img{width:220px}
+.logo small{display:block;font-size:13px;line-height:1;margin-top:5px;color:#b9b9c0}
+nav{display:flex;gap:30px}
+nav a{text-decoration:none;font-size:15px;padding:12px 0;color:#d9d9de}
+nav a:hover{color:#fff}
+.menu{display:none}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:11px 24px;border-radius:8px;font-size:16px;font-weight:600;text-decoration:none;line-height:1.2;border:1px solid currentColor;transition:background .2s,color .2s}
+.btn svg{width:20px;height:20px;flex:none}
+.main{background:var(--orange);color:#160b02;border-color:var(--orange)}
+.main:hover{background:#ff9a45;border-color:#ff9a45}
+.top .btn{min-height:44px;padding:9px 18px;font-size:15px}
+.btns{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+
+.show{background:var(--black);color:#fff}
+.stage{position:relative;overflow:hidden;background:radial-gradient(circle at var(--at,72% 50%),#ffffff42,#fff0 var(--r1,min(26vw,340px))),radial-gradient(circle at var(--at,72% 50%),var(--glow,#55565e),var(--base,#050506) var(--r2,min(56vw,720px)))}
+.stage::before{content:"";position:absolute;inset:-20% -60%;background:linear-gradient(112deg,#fff0 42%,#ffffff24 48%,#ffffff3d 50%,#ffffff24 52%,#fff0 58%);transform:translateX(var(--luz,18%));pointer-events:none}
+.stage::after{content:"";position:absolute;inset:0;background:var(--trilhas);pointer-events:none}
+.caps,.scene{z-index:1}
+.caps{position:relative;max-width:1240px;margin:auto;padding:56px max(5vw,18px)}
+.cap+.cap{margin-top:56px}
+.cap h1,.cap h2{font-size:clamp(34px,4.300vw,56px)}
+.cap p{font-size:19px;color:#fff;margin:18px 0 28px;max-width:28em}
+.show .btns{justify-content:flex-start}
+.show .btn:not(.main){border-color:#66666e}
+.show .btn:not(.main):hover{background:#fff;color:#17171a}
+.cores{display:flex;flex-wrap:wrap;gap:10px 24px;list-style:none;margin:0;padding:0;font-weight:600}
+.cores li{display:flex;align-items:center;gap:9px}
+.cores li::before{content:"";width:18px;height:18px;border-radius:50%;background:var(--c);box-shadow:0 0 0 1px #77777f}
+.scene{--s:.5;--g:1;--h:min(calc(100vh - 150px),660px);--w:calc(var(--h)*.4842);height:calc(var(--h) + 40px);position:relative;perspective:1700px}
+.phone,.other{position:absolute;left:50%;top:50%;width:var(--w);height:var(--h);margin:calc(var(--h)/-2) 0 0 calc(var(--w)/-2)}
+.phone{transform-style:preserve-3d;transform:translate(calc(var(--s)*var(--g)*-150%),calc(var(--s)*-4%)) scale(var(--s))}
+.other{transform:translate(calc(var(--s)*var(--g)*var(--i)*100% + var(--fuga,0)*260%),calc(var(--s)*var(--y))) rotateY(-12deg) scale(var(--s))}
+.scene img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;transform:translateZ(calc(var(--h)*.012))}
+.front{transform:rotateY(180deg) translateZ(calc(var(--h)*.012))}
+.front span{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;}
+.front span img{position:static;width:78%;height:auto}
+.edge{position:absolute;inset:.4% 1.300%;border-radius:calc(var(--h)*.082);background:var(--edge,#35141b)}
+.x,.iph img+img,.x img+img{visibility:hidden}
+
+.anim{height:465vh}
+.anim .stage{position:sticky;top:72px;height:calc(100vh - 72px);height:calc(100svh - 72px)}
+.anim .caps{position:absolute;inset:0;padding-block:0}
+.anim .cap{position:absolute;top:50%;left:max(5vw,18px);width:min(40%,500px);margin:0;translate:0 -50%}
+.anim .cap+.cap{opacity:0;visibility:hidden}
+.anim .scene{position:absolute;left:46%;right:0;top:0;height:100%}
+.anim .cores li{opacity:.8;transition:opacity .25s}
+.anim .cores li.on{opacity:1}
+.anim .phone{will-change:transform}
+@media(min-width:1240px){.anim .scene{right:calc(50vw - 620px)}}
+@media(max-width:860px) and (orientation:portrait){
+ .scene{--h:min(48vh,430px,var(--cabe,430px))}
+ .stage{--at:50% 66%;--r1:78vw;--r2:112vw}
+ .anim{height:400vh}
+ .anim .scene{left:0;right:0;top:auto;bottom:0;height:calc(var(--h) + 28px)}
+ .anim .cap{top:26px;width:auto;right:18px;translate:none}
+ .cap p{font-size:17px;margin:12px 0 18px}
+ .cap h1{font-size:clamp(32px,9.500vw,46px)}
+ .cap .btn:not(.main){display:none}
+}
+@media(max-width:340px) and (orientation:portrait),(max-width:860px) and (max-height:700px) and (orientation:portrait){.anim .cap{top:20px}.cap h1,.cap h2{font-size:28px}.cap p{font-size:15px;line-height:1.5;margin:10px 0 14px}.cores{gap:6px 14px;font-size:14px}.cores li{gap:6px}.cores li::before{width:14px;height:14px}}
+@media(max-height:560px) and (orientation:landscape){.scene{--h:max(calc(100vh - 110px),200px)}.cap .btn:not(.main){display:none}.cap p{margin:8px 0 14px;font-size:16px}.cap h1,.cap h2{font-size:30px}}
+
+.block{padding-block:clamp(60px,8vw,112px);background:var(--piano);border-top:1px solid #ffffff2b}
+.range .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,88px);align-items:stretch}
+.close{background:radial-gradient(circle at 70% 40%,#6a6c75,#17171b 75%);border-radius:8px;overflow:hidden;position:relative;min-height:420px}
+.close img{position:absolute;width:185%;height:auto;max-width:none;left:12%;top:9%}
+.list{list-style:none;margin:32px 0 0;padding:0}
+.list li{padding:26px 0;border-top:1px solid var(--line)}
+.list li:last-child{border-bottom:1px solid var(--line)}
+.list p{color:var(--soft);margin-top:4px}
+
+.brands{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));color:#fff}
+.brand{position:relative;overflow:hidden;padding:clamp(48px,6vw,84px) max(5vw,18px) 0;text-align:center;border-top:1px solid #ffffff2b;background:url(assets/circuito-direita.svg) right top/min(30vw,400px) auto no-repeat,linear-gradient(116deg,#ffffff1c,#ffffff08 31%,#fff0 31.200%),radial-gradient(circle at 50% 88%,var(--g),#050506 62%)}
+.brand+.brand{border-left:1px solid #ffffff24}
+.brand p{max-width:26em;text-wrap:balance;margin:12px auto 24px;font-size:18px}
+.duo{display:flex;justify-content:center;height:clamp(260px,31vw,430px);margin-top:44px}
+.duo img{width:clamp(150px,18vw,250px);height:auto;align-self:flex-start;flex:none}
+.duo img+img{margin:32px 0 0 -26px}
+
+.state .wrap>p{max-width:38em;margin-top:18px;color:var(--soft);font-size:18px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px);margin-top:44px}
+.two div{border-top:2px solid var(--ink);padding-top:22px}
+.two p{margin:10px 0 18px;color:var(--soft)}
+
+.marcas{overflow:hidden;border-block:1px solid #ffffff2b;background:linear-gradient(#1b1b20,#0b0b0d 50%,#050506 50.500%);color:#fff;padding-block:clamp(36px,4vw,56px)}
+.marcas h2{font-size:18px;font-weight:600;letter-spacing:0;text-align:center;color:var(--soft);margin:0 18px 26px}
+.fita{display:flex;width:max-content;animation:fita 60s linear infinite}
+.fita ul{display:flex;flex:none;list-style:none;margin:0;padding:0}
+.fita li{display:flex;align-items:center;height:64px;margin-right:clamp(56px,7vw,104px)}
+.fita img{display:block;width:auto;height:54px}
+.fita .m-samsung{height:30px}.fita .m-realme{height:50px}
+@keyframes fita{to{transform:translateX(-50%)}}
+
+.venda[hidden],nav a[hidden],.mais[hidden]{display:none}
+.filtros{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.filtros:empty{display:none}
+.filtros button{font:inherit;font-size:15px;font-weight:600;min-height:44px;padding:8px 18px;border-radius:8px;border:1px solid #5b5b66;background:#0b0b0d;color:#fff;cursor:pointer}
+.filtros [aria-pressed=true]{background:#fff;color:#111;border-color:#fff}
+.filtros button:focus-visible,.mais:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.vitrine{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.vitrine li{display:flex;flex-direction:column;background:#131316;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.vitrine img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:#fff}
+.vitrine div{display:flex;flex-direction:column;flex:1;padding:16px;overflow-wrap:anywhere}
+.vitrine h3{font-size:19px}
+.vitrine p{font-size:15px;line-height:1.45;color:var(--soft);margin-top:6px}
+.vitrine .preco{font-size:21px;font-weight:700;color:#fff;margin:12px 0 16px}
+.vitrine .btn{margin-top:auto;min-height:46px;padding:9px 12px;font-size:15px}
+.mais{font-family:inherit;background:none;color:#fff;cursor:pointer;margin-top:28px}
+
+.jbl{overflow:hidden}
+.jbl .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,64px);align-items:center}
+.jbl ul{list-style:none;margin:24px 0 0;padding:0}
+.jbl li{padding:12px 0;border-top:1px solid var(--line)}
+.jbl li:last-child{border-bottom:1px solid var(--line)}
+.gal{min-width:0}
+.box{position:relative;aspect-ratio:1.600;display:grid;place-items:center;isolation:isolate}
+.box::before{content:"";position:absolute;inset:-6% -4%;z-index:-1;background:radial-gradient(closest-side,#ffc58f8c,#e8833a4d 45%,#e8833a00)}
+.box img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:opacity .2s}
+.box img.sai{opacity:0}
+.thumbs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:28px}
+.thumbs button{display:block;background:none;border:0;padding:0;cursor:pointer}
+.thumbs span{display:grid;place-items:center;height:72px;padding:8px;border:1px solid var(--line);border-radius:10px;background:radial-gradient(#6b5a4d,#1d1a19 85%)}
+.thumbs img{display:block;width:100%;height:100%;object-fit:contain;min-height:0}
+.thumbs button:hover span{border-color:#8a8a92}
+.thumbs [aria-pressed=true] span{border-color:var(--orange);box-shadow:0 0 0 1px var(--orange)}
+.thumbs button:focus-visible{outline:2px solid #fff;outline-offset:4px;border-radius:10px}
+.box i{position:absolute;left:50%;top:60%;width:96%;aspect-ratio:1.900;margin:-25% 0 0 -48%;border:2px solid var(--orange);border-radius:50%;opacity:0;animation:som 3.600s ease-out infinite}
+.box i:nth-child(2){animation-delay:1.200s}.box i:nth-child(3){animation-delay:2.400s}
+@keyframes som{0%{transform:scale(.72);opacity:0}25%{opacity:.6}100%{transform:scale(1.250);opacity:0}}
+
+.block,.brand{position:relative;overflow:clip}
+.block>.wrap,.brand>:not(.luz){position:relative;z-index:1}
+.luz{opacity:.65;position:absolute;width:var(--tam);aspect-ratio:720/600;pointer-events:none;right:var(--sai);top:0}
+.luz.esq{right:auto;top:auto;left:var(--sai);bottom:0;transform:rotate(180deg)}
+.brand .luz{--tam:min(30vw,400px);--sai:0px}
+.luz div{width:720px;height:600px;transform-origin:0 0;transform:scale(var(--k,.8))}
+.luz b{position:absolute;left:0;top:0;width:40px;height:5px;border-radius:3px;background:linear-gradient(90deg,#ff7a1a00,#ff9a45 60%,#fff);box-shadow:6px 0 14px 1px #ff8a2bb0;offset-anchor:100% 50%;offset-rotate:auto;opacity:0}
+.on>.luz b{animation:corre var(--t) linear var(--d) infinite}
+@keyframes corre{0%{offset-distance:0%;opacity:0}5%{opacity:1}42%{opacity:1}55%,100%{offset-distance:100%;opacity:0}}
+
+.steps{list-style:none;counter-reset:s;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.steps li{counter-increment:s}
+.steps li::before{content:counter(s);display:block;font-size:52px;font-weight:600;line-height:1;color:var(--rust);margin-bottom:16px}
+.steps p{margin-top:8px;color:var(--soft)}
+
+
+.end{color:#fff;text-align:center;}
+.end p{font-size:19px;margin:16px auto 30px;max-width:32em}
+.end .btn:not(.main):hover{background:#fff;color:#17171a}
+
+.visit .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,88px);align-items:stretch}
+address{font-style:normal;font-size:18px;margin:18px 0 28px;color:var(--soft)}
+dl{margin:0 0 30px;border-top:1px solid var(--line)}
+dl div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;padding:14px 0;border-bottom:1px solid var(--line)}
+dt{color:var(--soft)}
+dd{margin:0;font-weight:600}
+.map{position:relative;min-height:420px;border-radius:8px;overflow:hidden;background:#e3e3e7}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map a{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;padding:20px;text-decoration:none}
+.map a:focus-visible{outline-offset:-5px}
+
+footer{border-top:1px solid #ffffff24;background:url(assets/circuito-direita.svg) right top/min(40vw,420px) auto no-repeat,var(--black);color:#fff;padding-block:clamp(44px,5vw,64px)}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px}
+footer .btn{border-color:#66666e}
+footer .btn:hover{background:#fff;color:#17171a}
+footer p{width:100%;border-top:1px solid #2c2c31;padding-top:22px;color:#a6a6ae;font-size:14px}
+.float{display:none;transition:opacity .2s,visibility .2s}
+.float.some{opacity:0;visibility:hidden}
+
+@media(min-width:861px) and (max-width:1080px){nav{gap:18px}nav a:last-child{display:none}}
+@media(max-width:860px){
+ .vitrine{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .vitrine div{padding:12px}
+ .vitrine h3{font-size:17px}
+ .vitrine .preco{font-size:18px}
+ .vitrine .btn{font-size:14px;padding:9px 6px;white-space:nowrap}
+ :root{--tam:min(84vw,440px);--sai:-62px}
+ .brand{background-size:min(70vw,360px) auto,auto,auto}
+ .brand .luz{--tam:min(70vw,360px)}
+ .luz b:nth-child(n+5){display:none}
+ .top .btn{display:none}
+ .menu{display:grid;place-content:center;gap:6px;width:48px;height:48px;margin-right:-11px;padding:0;background:none;border:0;border-radius:8px;cursor:pointer}
+ .menu:focus-visible{outline:3px solid var(--orange)}
+ .menu i{display:block;width:26px;height:2px;border-radius:2px;background:#fff;transition:transform .2s,opacity .2s}
+ .menu[aria-expanded=true] i:first-child{transform:translateY(8px) rotate(45deg)}
+ .menu[aria-expanded=true] i:nth-child(2){opacity:0}
+ .menu[aria-expanded=true] i:last-child{transform:translateY(-8px) rotate(-45deg)}
+ nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;padding:6px max(5vw,18px) 14px;background:#0b0b0d;border-block:1px solid #ffffff24;box-shadow:0 24px 40px #000a;max-height:calc(100vh - 72px);overflow:auto}
+ .menu[aria-expanded=true]+nav{display:flex}
+ nav a{font-size:18px;font-weight:600;color:#fff;padding:13px 0;border-top:1px solid var(--line)}
+ nav a:first-child,nav a[hidden]+a{border-top:0}
+ .range .wrap,.visit .wrap{grid-template-columns:minmax(0,1fr)}
+ .steps,.jbl .wrap{grid-template-columns:minmax(0,1fr)}
+ .close{min-height:300px;background:radial-gradient(circle at 50% 40%,#6a6c75,#17171b 75%)}
+ .close img{width:min(64%,230px);left:50%;top:36px;translate:-50% 0}
+ .map{min-height:360px}
+ .steps{margin-top:32px}
+ .steps li{display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:14px}
+ .steps li::before{grid-row:1/3;font-size:44px;margin:0}
+ .float{display:flex;position:fixed;right:16px;bottom:16px;z-index:6;width:58px;height:58px;border-radius:50%;background:var(--orange);color:#160b02;align-items:center;justify-content:center;box-shadow:0 4px 16px #0005}
+ .float svg{width:28px;height:28px}
+ footer{padding-bottom:96px}
+}
+@media(max-width:600px){
+ .thumbs{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .brands,.two{grid-template-columns:minmax(0,1fr)}
+ .btns .btn,.mais{width:100%}
+}
+@media(max-width:359px){.vitrine div{padding:10px}.vitrine .preco{font-size:14px}.vitrine .btn{white-space:normal}}
+@media(prefers-reduced-motion:reduce){.fita{width:auto}.fita ul{flex-wrap:wrap;justify-content:center;width:100%}.fita [aria-hidden]{display:none}html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<svg class="symbols" aria-hidden="true">
+ <defs>
+  <linearGradient id="og" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffa04a"/><stop offset="1" stop-color="#dc5f0c"/></linearGradient>
+ </defs>
+ <symbol id="wa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 21l1.500-5A9 9 0 1 1 8 19.600z"/><path fill="currentColor" d="M9 7.200c.5-.3 1 0 1.200.5l.5 1.300c.1.400 0 .7-.7 1.500.7 1.500 1.700 2.500 3.300 3.200.8-1 1-1.100 1.500-.9l1.500.7c.5.300.5.700.3 1.300-.4 1-1.600 1.500-2.700 1.300-3.300-.6-6.100-3.500-6.400-6.500 0-1 .6-1.900 1.500-2.400z"/></symbol>
+ <symbol id="ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17" cy="7" r="1.300" fill="currentColor"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22c5-6 7-9 7-12a7 7 0 1 0-14 0c0 3 2 6 7 12z"/><circle cx="12" cy="10" r="2.500"/></g></symbol>
+</svg>
+
+<header class="top"><div class="wrap">
+ <a class="logo" href="#inicio" aria-label="Brastel Celulares e Acessórios, início">
+  <img class="simb" src="assets/logo-simbolo.webp" width="220" height="200" alt=""><span><img src="assets/logo-nome.webp" width="480" height="57" alt=""><small>Celulares e acessórios</small></span>
+ </a>
+ <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+ <nav id="menu" aria-label="Principal"><a href="#a-venda" hidden>À venda</a><a href="#produtos">Produtos</a><a href="#seminovos">Seminovos</a><a href="#jbl">JBL</a><a href="#loja">Como chegar</a><a href="https://www.instagram.com/brastel.cg" target="_blank" rel="noopener">Instagram</a></nav>
+ <a class="btn main" href="https://wa.me/5583999029953?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Brastel." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a>
+</div></header>
+
+<main id="inicio">
+<section class="show" id="show"><div class="stage">
+ <div class="caps">
+  <div class="cap">
+   <h1>Seu próximo celular está aqui</h1>
+   <p>iPhone, Samsung, Xiaomi, realme, acessórios e caixas de som JBL no Centro de Campina Grande.</p>
+   <div class="btns">
+    <a class="btn main" href="https://wa.me/5583999029953?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Brastel." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Chamar no WhatsApp</a>
+    <a class="btn" href="#loja">Visitar a loja</a>
+   </div>
+  </div>
+  <div class="cap">
+   <h2>iPhone 18 Pro</h2>
+   <p>Quatro cores para escolher. Consulte a disponibilidade com a nossa equipe.</p>
+   <ul class="cores" id="c1"><li style="--c:#54252e">Bordô</li><li style="--c:#8ea6c1">Glacial</li><li style="--c:#d2d3d6">Prateado</li><li style="--c:#242528">Preto</li></ul>
+  </div>
+  <div class="cap">
+   <h2>Prefere Android? Também temos</h2>
+   <p>Samsung, Xiaomi e realme. Conte o que você procura e a gente ajuda a encontrar o modelo certo.</p>
+   <ul class="cores" id="c2"><li style="--c:#242528">Preto</li><li style="--c:#f1efeb">Branco</li></ul>
+  </div>
+ </div>
+ <div class="scene" role="img" aria-label="iPhone 18 Pro e celulares Samsung, Xiaomi e realme vistos de costas">
+  <div class="other" style="--i:-.5;--y:4%"><img src="assets/samsung-titanio.svg" width="736" height="1520" alt=""></div>
+  <div class="other" style="--i:.5;--y:-4%"><img src="assets/xiaomi-preto.svg" width="736" height="1520" alt=""></div>
+  <div class="other" style="--i:1.5;--y:4%"><img src="assets/realme-verde.svg" width="736" height="1520" alt=""></div>
+  <div class="phone"><div class="edge" style="transform:translateZ(calc(var(--h)*-0.01))"></div><div class="edge" style="transform:translateZ(calc(var(--h)*-0.008))"></div><div class="edge" style="transform:translateZ(calc(var(--h)*-0.006))"></div><div class="edge" style="transform:translateZ(calc(var(--h)*-0.004))"></div><div class="edge" style="transform:translateZ(calc(var(--h)*-0.002))"></div><div class="edge" style="transform:translateZ(calc(var(--h)*0.0))"></div><div class="edge" style="transform:translateZ(calc(var(--h)*0.002))"></div><div class="edge" style="transform:translateZ(calc(var(--h)*0.004))"></div><div class="edge" style="transform:translateZ(calc(var(--h)*0.006))"></div><div class="edge" style="transform:translateZ(calc(var(--h)*0.008))"></div><div class="edge" style="transform:translateZ(calc(var(--h)*0.01))"></div>
+   <div class="face iph"><img src="assets/iphone-18-pro-bordo.svg" width="736" height="1520" alt=""><img src="assets/iphone-18-pro-glacial.svg" width="736" height="1520" alt=""><img src="assets/iphone-18-pro-prateado.svg" width="736" height="1520" alt=""><img src="assets/iphone-18-pro-preto.svg" width="736" height="1520" alt=""></div>
+   <div class="face x"><img src="assets/xiaomi-preto.svg" width="736" height="1520" alt=""><img src="assets/xiaomi-branco.svg" width="736" height="1520" alt=""></div>
+   <div class="face front"><img src="assets/tela.svg" width="736" height="1520" alt=""><span><img src="assets/logo-completa.webp" width="900" height="593" alt=""></span></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="block venda" id="a-venda" hidden><div class="wrap">
+ <h2>Celulares à venda agora</h2>
+ <div class="filtros" role="group" aria-label="Filtrar por marca"></div>
+ <ul class="vitrine"></ul>
+ <button class="btn mais" type="button" hidden>Ver todos</button>
+</div></section>
+
+<section class="block range" id="produtos"><div class="wrap">
+ <div class="close"><img src="assets/xiaomi-preto.svg" width="736" height="1520" alt="Detalhe das câmeras de um celular Xiaomi preto" loading="lazy"></div>
+ <div>
+  <h2>Celulares, acessórios e som em um só lugar</h2>
+  <ul class="list">
+   <li><h3>Celulares</h3><p>iPhone, Samsung, Xiaomi e realme, novos e seminovos, com garantia.</p></li>
+   <li><h3>Capinhas</h3><p>Informe o modelo do seu celular e consulte as opções.</p></li>
+   <li><h3>Acessórios</h3><p>Consulte a disponibilidade para o seu aparelho.</p></li>
+   <li><h3>Caixas de som</h3><p>JBL Boombox 4 original. Consulte a disponibilidade.</p></li>
+  </ul>
+ </div>
+</div></section>
+
+<section class="brands" aria-label="Marcas">
+ <div class="brand" style="--g:#c9506a;--b:#3d101b"><h2>iPhone</h2><p>Consulte os modelos, as cores e as capacidades disponíveis na loja.</p>
+  <div class="duo"><img src="assets/iphone-18-pro-bordo.svg" width="736" height="1520" alt="iPhone na cor bordô" loading="lazy"><img src="assets/iphone-18-pro-prateado.svg" width="736" height="1520" alt="iPhone na cor prateada" loading="lazy"></div></div>
+ <div class="brand" style="--g:#8d86b8;--b:#262338"><h2>Samsung</h2><p>Pergunte pelos modelos Galaxy, as cores e a memória que estão na loja.</p>
+  <div class="duo"><img src="assets/samsung-preto.svg" width="736" height="1520" alt="Celular Samsung preto" loading="lazy"><img src="assets/samsung-titanio.svg" width="736" height="1520" alt="Celular Samsung cinza" loading="lazy"></div></div>
+ <div class="brand" style="--g:#7fb2ea;--b:#1c3757"><h2>Xiaomi</h2><p>Diga como você usa o celular e receba indicações de modelos.</p>
+  <div class="duo"><img src="assets/xiaomi-preto.svg" width="736" height="1520" alt="Celular Xiaomi preto" loading="lazy"><img src="assets/xiaomi-branco.svg" width="736" height="1520" alt="Celular Xiaomi branco" loading="lazy"></div></div>
+ <div class="brand" style="--g:#4f8a6c;--b:#12261c"><h2>realme</h2><p>Consulte os modelos, as cores e a memória de cada um.</p>
+  <div class="duo"><img src="assets/realme-verde.svg" width="736" height="1520" alt="Celular realme verde" loading="lazy"><img src="assets/realme-prata.svg" width="736" height="1520" alt="Celular realme prateado" loading="lazy"></div></div>
+</section>
+
+<section class="block state" id="seminovos"><div class="wrap">
+ <h2>Novo ou seminovo, sempre com garantia</h2>
+ <p>A Brastel trabalha com aparelhos selecionados e de procedência. Você escolhe o que combina com o seu momento.</p>
+ <div class="two">
+  <div><h3>Novos</h3><p>Para quem quer ser o primeiro dono do aparelho. Pergunte pelas cores e capacidades que estão na loja.</p></div>
+  <div><h3>Seminovos</h3><p>Aparelhos já usados e selecionados pela loja. Pergunte sobre o estado, a bateria e a garantia de cada um.</p></div>
+ </div>
+</div></section>
+
+<section class="block jbl" id="jbl"><div class="wrap">
+ <div><h2>JBL Boombox 4 original para levar o som com você</h2>
+  <ul>
+   <li>Som JBL Pro com AI Sound Boost</li>
+   <li>Até 34 horas de reprodução, com o Playtime Boost</li>
+   <li>À prova d’água e de poeira, com proteção IP68</li>
+  </ul></div>
+ <div class="gal">
+  <div class="box"><i></i><i></i><i></i><img src="assets/boombox-4-perfil.webp" width="1200" height="685" alt="JBL Boombox 4 preta vista de perfil, com a lateral iluminada em laranja" loading="lazy"></div>
+  <div class="thumbs" role="group" aria-label="Fotos da JBL Boombox 4">
+   <button type="button" aria-pressed="true" aria-label="De perfil" data-foto="assets/boombox-4-perfil.webp" data-w="1200" data-h="685" data-alt="JBL Boombox 4 preta vista de perfil, com a lateral iluminada em laranja"><span><img src="assets/boombox-4-perfil-mini.webp" width="200" height="115" alt="" loading="lazy"></span></button>
+   <button type="button" aria-pressed="false" aria-label="Frente" data-foto="assets/boombox-4-frente.webp" data-w="1200" data-h="655" data-alt="JBL Boombox 4 preta vista de frente"><span><img src="assets/boombox-4-frente-mini.webp" width="200" height="110" alt="" loading="lazy"></span></button>
+   <button type="button" aria-pressed="false" aria-label="Lateral" data-foto="assets/boombox-4-lateral.webp" data-w="800" data-h="1034" data-alt="Lateral da JBL Boombox 4 com o detalhe iluminado em laranja"><span><img src="assets/boombox-4-lateral-mini.webp" width="200" height="259" alt="" loading="lazy"></span></button>
+   <button type="button" aria-pressed="false" aria-label="Em cima" data-foto="assets/boombox-4-cima.webp" data-w="1200" data-h="529" data-alt="Parte de cima da JBL Boombox 4, com a alça e os botões"><span><img src="assets/boombox-4-cima-mini.webp" width="200" height="89" alt="" loading="lazy"></span></button>
+   <button type="button" aria-pressed="false" aria-label="Atrás" data-foto="assets/boombox-4-tras.webp" data-w="1200" data-h="650" data-alt="Parte de trás da JBL Boombox 4"><span><img src="assets/boombox-4-tras-mini.webp" width="200" height="109" alt="" loading="lazy"></span></button>
+   <button type="button" aria-pressed="false" aria-label="Embalagem" data-foto="assets/boombox-4-embalagem.webp" data-w="1200" data-h="791" data-alt="Embalagem da JBL Boombox 4"><span><img src="assets/boombox-4-embalagem-mini.webp" width="200" height="132" alt="" loading="lazy"></span></button>
+  </div>
+ </div>
+</div></section>
+
+<section class="marcas" aria-labelledby="marcas">
+ <h2 id="marcas">Marcas que você encontra na Brastel</h2>
+ <div class="fita">
+  <ul><li><img class="m-apple" src="assets/marca-apple.svg" width="24" height="24" alt="Apple"></li><li><img class="m-samsung" src="assets/marca-samsung.svg" width="652" height="100" alt="Samsung"></li><li><img class="m-xiaomi" src="assets/marca-xiaomi.svg" width="24" height="24" alt="Xiaomi"></li><li><img class="m-realme" src="assets/marca-realme.svg" width="460" height="170" alt="realme"></li><li><img class="m-jbl" src="assets/marca-jbl.svg" width="330" height="210" alt="JBL"></li></ul>
+  <ul aria-hidden="true"><li><img class="m-apple" src="assets/marca-apple.svg" width="24" height="24" alt=""></li><li><img class="m-samsung" src="assets/marca-samsung.svg" width="652" height="100" alt=""></li><li><img class="m-xiaomi" src="assets/marca-xiaomi.svg" width="24" height="24" alt=""></li><li><img class="m-realme" src="assets/marca-realme.svg" width="460" height="170" alt=""></li><li><img class="m-jbl" src="assets/marca-jbl.svg" width="330" height="210" alt=""></li></ul>
+  <ul aria-hidden="true"><li><img class="m-apple" src="assets/marca-apple.svg" width="24" height="24" alt=""></li><li><img class="m-samsung" src="assets/marca-samsung.svg" width="652" height="100" alt=""></li><li><img class="m-xiaomi" src="assets/marca-xiaomi.svg" width="24" height="24" alt=""></li><li><img class="m-realme" src="assets/marca-realme.svg" width="460" height="170" alt=""></li><li><img class="m-jbl" src="assets/marca-jbl.svg" width="330" height="210" alt=""></li></ul>
+  <ul aria-hidden="true"><li><img class="m-apple" src="assets/marca-apple.svg" width="24" height="24" alt=""></li><li><img class="m-samsung" src="assets/marca-samsung.svg" width="652" height="100" alt=""></li><li><img class="m-xiaomi" src="assets/marca-xiaomi.svg" width="24" height="24" alt=""></li><li><img class="m-realme" src="assets/marca-realme.svg" width="460" height="170" alt=""></li><li><img class="m-jbl" src="assets/marca-jbl.svg" width="330" height="210" alt=""></li></ul>
+  <ul aria-hidden="true"><li><img class="m-apple" src="assets/marca-apple.svg" width="24" height="24" alt=""></li><li><img class="m-samsung" src="assets/marca-samsung.svg" width="652" height="100" alt=""></li><li><img class="m-xiaomi" src="assets/marca-xiaomi.svg" width="24" height="24" alt=""></li><li><img class="m-realme" src="assets/marca-realme.svg" width="460" height="170" alt=""></li><li><img class="m-jbl" src="assets/marca-jbl.svg" width="330" height="210" alt=""></li></ul>
+  <ul aria-hidden="true"><li><img class="m-apple" src="assets/marca-apple.svg" width="24" height="24" alt=""></li><li><img class="m-samsung" src="assets/marca-samsung.svg" width="652" height="100" alt=""></li><li><img class="m-xiaomi" src="assets/marca-xiaomi.svg" width="24" height="24" alt=""></li><li><img class="m-realme" src="assets/marca-realme.svg" width="460" height="170" alt=""></li><li><img class="m-jbl" src="assets/marca-jbl.svg" width="330" height="210" alt=""></li></ul>
+ </div>
+</section>
+
+<section class="block" id="como-comprar"><div class="wrap">
+ <h2>Como comprar na Brastel</h2>
+ <ol class="steps">
+  <li><h3>Chame no WhatsApp</h3><p>Conte qual celular, acessório ou caixa de som você procura.</p></li>
+  <li><h3>Confirme os detalhes</h3><p>Tire suas dúvidas sobre modelo, cor, preço e garantia.</p></li>
+  <li><h3>Visite a loja</h3><p>Veja o aparelho de perto na Rua Marquês do Herval, no Centro.</p></li>
+ </ol>
+</div></section>
+
+<section class="block visit" id="loja"><div class="wrap">
+ <div>
+  <h2>Visite nossa loja</h2>
+  <address>Rua Marquês do Herval, 151, Loja 17<br>Centro, Campina Grande, PB</address>
+  <dl>
+   <div><dt>Segunda a sexta</dt><dd>8h às 18h</dd></div>
+   <div><dt>Sábado</dt><dd>8h às 14h</dd></div>
+   <div><dt>WhatsApp</dt><dd>(83) 99902-9953</dd></div>
+  </dl>
+ </div>
+ <div class="map">
+  <iframe title="Mapa da Brastel Celulares" src="https://maps.google.com/maps?q=Rua%20Marqu%C3%AAs%20do%20Herval%2C%20151%2C%20Centro%2C%20Campina%20Grande%20-%20PB&amp;z=17&amp;hl=pt-BR&amp;output=embed" loading="lazy" tabindex="-1"></iframe>
+  <!-- O link cobre o mapa: qualquer clique abre a rota a partir de onde o cliente está -->
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua%20Marqu%C3%AAs%20do%20Herval%2C%20151%2C%20Centro%2C%20Campina%20Grande%20-%20PB" target="_blank" rel="noopener"><span class="btn main"><svg aria-hidden="true"><use href="#pin"/></svg>Traçar rota até a loja</span></a>
+ </div>
+</div></section>
+
+
+<section class="block end"><div class="wrap">
+ <h2>Vamos encontrar o seu próximo celular?</h2>
+ <p>Fale com a Brastel agora ou acompanhe as novidades no Instagram.</p>
+ <div class="btns"><a class="btn main" href="https://wa.me/5583999029953?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Brastel." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Chamar no WhatsApp</a><a class="btn" href="https://www.instagram.com/brastel.cg" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ig"/></svg>Seguir @brastel.cg</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <a class="logo" href="#inicio" aria-label="Voltar ao início"><img src="assets/logo-completa.webp" width="900" height="593" alt="Brastel Celulares e Acessórios" loading="lazy"></a>
+ <p>Brastel Celulares. Rua Marquês do Herval, 151, Loja 17, Centro, Campina Grande, PB.</p>
+</div></footer>
+
+<a class="float" href="https://wa.me/5583999029953?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Brastel." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
+<script>
+{
+// O botão flutuante some na abertura e no fim, onde já existe um botão do WhatsApp
+const f=document.querySelector('.float'),fim=document.querySelector('.end .btns');
+const ver=()=>{const r=fim.getBoundingClientRect();f.classList.toggle('some',scrollY<innerHeight*.25||(r.top<innerHeight&&r.bottom>72))};
+addEventListener('scroll',ver,{passive:true});addEventListener('resize',ver);ver();
+}
+{
+// Menu do celular
+const b=document.querySelector('.menu'),abre=v=>b.setAttribute('aria-expanded',v);
+b.addEventListener('click',()=>abre(b.getAttribute('aria-expanded')!=='true'));
+document.addEventListener('click',e=>{if(!e.target.closest('.menu')&&(e.target.closest('nav a')||!e.target.closest('nav')))abre(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){abre(false);b.focus()}});
+}
+{
+// Animação da capa: tudo depende da posição da rolagem (p vai de 0 a .79)
+const show=document.querySelector('#show'),$=s=>show.querySelector(s),$$=s=>[...show.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion: reduce)');
+const phone=$('.phone'),others=$$('.other'),scene=$('.scene'),iph=$('.iph'),x=$('.x');
+const ip=$$('.iph img'),xi=$$('.x img'),caps=$$('.cap'),l1=$$('#c1 li'),l2=$$('#c2 li'),edges=['#35141b','#647c98','#a3a5a9','#131416'];
+const seg=(p,a,b)=>Math.min(1,Math.max(0,(p-a)/(b-a))),ease=t=>t*t*(3-2*t);
+// trechos em que cada texto fica visível
+const times=[[-1,.09],[.13,.50],[.57,2]];
+// fundo: [início, fim, cor em volta, luz atrás do celular]
+const fundos=[[.07,.15,'45121f','cf4c66'],[.20,.26,'25476e','7fb2ea'],[.28,.34,'41444b','b2b7c1'],[.36,.42,'050506','62646d'],[.69,.76,'565047','cfc5b4']]
+ .map(([a,z,...c])=>[a,z,...c.map(rgb)]);
+function rgb(s){return [0,2,4].map(i=>parseInt(s.slice(i,i+2),16))}
+const mix=(c,d,t)=>c.map((v,i)=>v+(d[i]-v)*t),css=c=>`rgb(${c.map(Math.round)})`,stage=$('.stage');
+function paint(p){
+ let b=rgb('050506'),g=rgb('55565e');
+ for(const [a,z,c,d] of fundos){const t=ease(seg(p,a,z));b=mix(b,c,t);g=mix(g,d,t)}
+ stage.style.setProperty('--base',css(b));stage.style.setProperty('--glow',css(g));
+ // reflexo que atravessa o fundo duas vezes durante a rolagem
+ stage.style.setProperty('--luz',(-45+((p*2+.72)%1)*90)+'%');
+}
+const wipe=(el,t)=>{el.style.visibility=t>0?'visible':'hidden';el.style.clipPath=t<1?`inset(${(1-t)*100}% 0 0 0)`:'none'};
+let cur=0,goal=0,raf=0;
+function draw(p){
+ paint(p);
+ const go=ease(seg(p,.04,.15)),spin=ease(seg(p,.46,.64));
+ const turn=16*(1-go)+Math.sin(seg(p,.15,.46)*Math.PI*2)*9+360*spin;
+ phone.style.transform=`translate(${-150*esc*vao*(1-go)}%,${-4*esc*(1-go)}%) rotateY(${turn}deg) scale(${esc+(1-esc)*go})`;
+ // os outros celulares saem pela direita, começando pelo último
+ others.forEach((o,i)=>{const t=ease(seg(p,.03+(2-i)*.015,.12+(2-i)*.015));o.style.setProperty('--fuga',t);o.style.visibility=t<1?'visible':'hidden'});
+ // cores do iPhone
+ const w=[.20,.28,.36].map(a=>ease(seg(p,a,a+.06)));
+ w.forEach((t,i)=>wipe(ip[i+1],t));
+ const n=w.filter(t=>t>.5).length;
+ l1.forEach((e,i)=>e.classList.toggle('on',i===n));
+ // depois de meia volta, a traseira passa a ser a do Xiaomi
+ const swap=spin>.5;
+ iph.style.visibility=swap?'hidden':'visible';
+ if(swap)ip.forEach(e=>e.style.visibility='hidden');else ip[0].style.visibility='visible';
+ x.style.visibility=xi[0].style.visibility=swap?'visible':'hidden';
+ const b=ease(seg(p,.69,.76));wipe(xi[1],swap?b:0);
+ l2.forEach((e,i)=>e.classList.toggle('on',i===+(b>.5)));
+ phone.style.setProperty('--edge',swap&&b>.5?'#85878c':edges[n]);
+ caps.forEach((c,i)=>{const [a,z]=times[i],o=Math.min(seg(p,a,a+.03),1-seg(p,z,z+.03));c.style.opacity=o;c.style.visibility=o>0?'visible':'hidden'});
+}
+// tamanho e distância dos quatro celulares para caberem lado a lado
+let esc=.5,vao=1;
+function medir(){
+ // com o celular em pé, os aparelhos ocupam só o espaço que sobra abaixo do texto
+ const pe=matchMedia('(max-width:860px) and (orientation:portrait)').matches&&!calm.matches;
+ if(pe)scene.style.setProperty('--cabe',Math.max(150,stage.clientHeight-Math.max(...caps.map(c=>c.offsetTop+c.offsetHeight))-44)+'px');else scene.style.removeProperty('--cabe');
+ vao=innerWidth<=860?.91:.96;esc=Math.min(.74,scene.clientWidth*.97/(phone.offsetWidth*(3*vao+1)));scene.style.setProperty('--s',esc);scene.style.setProperty('--g',vao)}
+function tick(){cur+=(goal-cur)*.16;if(Math.abs(goal-cur)<.0004)cur=goal;draw(cur);raf=cur===goal?0:requestAnimationFrame(tick)}
+function read(){if(calm.matches)return;const r=show.getBoundingClientRect(),v=$('.stage').offsetHeight;goal=.79*seg(72-r.top,0,r.height-v);if(!raf)raf=requestAnimationFrame(tick)}
+function setup(){
+ cancelAnimationFrame(raf);raf=0;show.classList.toggle('anim',!calm.matches);
+ if(calm.matches){stage.removeAttribute('style');show.querySelectorAll('.stage [style]:not(.edge):not(li):not(.other)').forEach(e=>e.removeAttribute('style'));others.forEach(o=>{o.style.removeProperty('--fuga');o.style.visibility=''});medir();return}
+ document.fonts?.ready.then(()=>{medir();read();draw(cur)});
+ medir();read();cur=goal;draw(cur);
+}
+addEventListener('scroll',read,{passive:true});addEventListener('resize',()=>{medir();read();if(!calm.matches)draw(cur)});calm.addEventListener('change',setup);setup();
+}
+{
+// Luzes que correm pelas trilhas: [caminho, comprimento]. Só animam nas seções visíveis.
+const trilhas=[["M730.0 75.0L525.4 75.0L457.4 143.0L255.4 143.0L201.4 197.0L86.0 197.0", 695], ["M420.0 -10.0L420.0 30.0L366.0 84.0L176.0 84.0", 306], ["M556.0 293.5L497.3 293.5L435.3 355.5L297.3 355.5L259.3 393.5L242.0 393.5", 355], ["M730.0 49.0L514.6 49.0L446.6 117.0L244.6 117.0L190.6 171.0L60.0 171.0", 721], ["M640.0 372.0L640.0 430.0L590.0 480.0L590.0 508.0", 157], ["M730.0 470.0L690.0 470.0L664.0 496.0L664.0 554.0", 135], ["M556.0 319.5L508.1 319.5L446.1 381.5L308.1 381.5L270.1 419.5L190.0 419.5", 407]];
+if(CSS.supports('offset-path','path("M0 0L1 1")')){
+ const ver=new IntersectionObserver(l=>l.forEach(e=>e.target.classList.toggle('on',e.isIntersecting)));
+ const medir=new ResizeObserver(l=>l.forEach(e=>e.target.style.setProperty('--k',e.contentRect.width/720)));
+ document.querySelectorAll('.stage,.block,.brand').forEach((s,n)=>{
+  (s.matches('.brand')?['']:['','esq']).forEach((lado,m)=>{
+   const luz=document.createElement('div');luz.className='luz '+lado;luz.setAttribute('aria-hidden','true');
+   luz.innerHTML='<div>'+trilhas.map(([d,c],i)=>{const t=c/170/.55+1;return `<b style="offset-path:path('${d}');--t:${t.toFixed(1)}s;--d:${(-((i*2.7+n*1.3+m*1.9)%t)).toFixed(1)}s"></b>`}).join('')+'</div>';
+   s.prepend(luz);medir.observe(luz);
+  });
+  ver.observe(s);
+ });
+}
+}
+{
+const foto=document.querySelector('.box img'),bts=[...document.querySelectorAll('.thumbs button')];let vez=0;
+bts.forEach(b=>b.addEventListener('click',()=>{
+ const n=++vez,d=b.dataset,nova=new Image();
+ bts.forEach(o=>o.setAttribute('aria-pressed',o===b));
+ foto.classList.add('sai');
+ const troca=()=>{if(n!==vez)return;foto.width=d.w;foto.height=d.h;foto.alt=d.alt;foto.src=d.foto;foto.classList.remove('sai')};
+ nova.onload=()=>setTimeout(troca,180);nova.onerror=troca;nova.src=d.foto;
+}));
+}
+{
+// Celulares cadastrados no painel. Sem nenhum cadastro, a seção não aparece.
+const sec=document.querySelector('#a-venda'),ul=sec.querySelector('ul'),fil=sec.querySelector('.filtros'),mais=sec.querySelector('.mais');
+const el=(t,c,x)=>{const n=document.createElement(t);if(c)n.className=c;if(x)n.textContent=x;return n};
+let todos=[],marca='',aberto=false;
+const mostrar=()=>{
+ const l=todos.filter(c=>!marca||c.marca===marca);
+ ul.replaceChildren(...(aberto?l:l.slice(0,8)).map(c=>{
+  const li=el('li'),d=el('div'),i=el('img'),a=el('a','btn main','Tenho interesse'),nome=[c.modelo,c.memoria,c.cor].filter(Boolean).join(' ');
+  i.src='fotos/'+c.foto;i.alt=nome;i.loading='lazy';
+  a.href='https://wa.me/5583999029953?text='+encodeURIComponent(`Olá! Tenho interesse no ${nome} (${c.condicao.toLowerCase()}) que vi no site.`);
+  a.target='_blank';a.rel='noopener';a.setAttribute('aria-label','Tenho interesse no '+nome);
+  d.append(el('h3','',c.modelo),el('p','',[c.condicao,c.memoria,c.cor].filter(Boolean).join(', ')));
+  if(c.detalhes)d.append(el('p','',c.detalhes));
+  d.append(el('p','preco',c.preco.replace(' ','\u00a0')||'Consulte o preço'),a);li.append(i,d);return li}));
+ mais.hidden=aberto||l.length<=8;
+};
+mais.addEventListener('click',()=>{aberto=true;mostrar()});
+fetch('celulares.json').then(r=>r.ok?r.json():[]).then(l=>{
+ if(!l.length)return;
+ todos=l;const ms=[...new Set(l.map(c=>c.marca))];
+ if(ms.length>1)fil.append(...['',...ms].map(m=>{const b=el('button','',m||'Todos');b.type='button';b.setAttribute('aria-pressed',!m);
+  b.addEventListener('click',()=>{marca=m;aberto=false;[...fil.children].forEach(o=>o.setAttribute('aria-pressed',o===b));mostrar()});return b}));
+ mostrar();sec.hidden=false;document.querySelector('nav a[href="#a-venda"]').hidden=false;
+}).catch(()=>{});
+}
+</script>
+</body>
+</html>
